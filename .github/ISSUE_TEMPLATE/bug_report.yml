@@ -1,0 +1,46 @@
+name: Bug Report
+description: Report a tool that isn't working as expected
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! mega-tools runs 100% locally, so please describe the file *type* involved — never attach sensitive or personal files to a public issue.
+  - type: input
+    id: tool
+    attributes:
+      label: Tool name
+      description: Which tool/workspace is affected? (e.g. Merge PDF, Image Compressor)
+      placeholder: e.g. PDF Studio
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Exact steps, including input format and approximate file size.
+      placeholder: |
+        1. Opened …
+        2. Dropped a …
+        3. Expected … but saw …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior vs. actual behavior
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser & device
+      placeholder: e.g. Chrome 131 on Windows 11, desktop
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Console errors (DevTools → Console), screenshots of the UI, or links. Strip anything sensitive first.

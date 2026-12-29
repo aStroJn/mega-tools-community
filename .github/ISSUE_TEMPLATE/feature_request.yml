@@ -1,0 +1,40 @@
+name: Tool Request
+description: Suggest a new local browser tool or an improvement to an existing one
+title: "[Request] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Reminder: mega-tools tools must run **entirely in the browser** — nothing may be uploaded to a server.
+  - type: input
+    id: tool
+    attributes:
+      label: Proposed tool name
+      placeholder: e.g. TOML ↔ JSON Converter
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does it solve?
+      description: What are you trying to do today, and what's painful about it?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Inputs, outputs, and key options you imagine. Note if an existing tool could be extended instead.
+    validations:
+      required: true
+  - type: textarea
+    id: privacy
+    attributes:
+      label: How can it stay 100% local?
+      description: Which browser APIs would it use (Canvas, WebCrypto, File System…)? Leave blank if unsure — we'll figure it out together.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Existing sites/tools you tried, and why they fell short (uploads, ads, sign-ups…).
