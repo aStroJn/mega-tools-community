@@ -8,6 +8,8 @@
 
 <p>
   <a href="https://megatools-local.vercel.app/"><strong>Try it live</strong></a> ·
+  <a href="#whats-new">What's New</a> ·
+  <a href="./CHANGELOG.md">Changelog</a> ·
   <a href="https://github.com/aStroJn/mega-tools-community/issues/new?template=bug_report.yml">Report a Bug</a> ·
   <a href="https://github.com/aStroJn/mega-tools-community/issues/new?template=feature_request.yml">Request a Tool</a> ·
   <a href="./SECURITY.md">Security</a>
@@ -30,7 +32,24 @@ Most "free online converter" sites upload your files to their servers, show ads,
 
 - **Private by design** — PDFs, photos, passwords, and spreadsheets never leave your device.
 - **No sign-up, no ads** — Open a tool and use it. Favorites, recents, and theme live in your browser only.
-- **One searchable catalog** — 547 tools across 12 benches, reachable from the `Ctrl`/`Cmd` + `K` palette instead of a dozen bookmarked websites. Drop a file on the home page and mega-tools suggests the tools that can process it.
+- **One connected catalog** — 547 tools across 12 benches, reachable from the `Ctrl`/`Cmd` + `K` palette instead of a dozen bookmarked websites. Search by the job you want done, drop in a file for smart tool suggestions, and send work from one tool to the next without downloading and re-uploading it.
+
+## What's new
+
+### Workflow Continuity Update
+
+Your tools now work together — **less downloading, less re-uploading, more getting things done.**
+
+- **Send work between tools** — Finish in one tool and hand the result directly to the next.
+- **Working and output trays** — Keep files, recent work, and finished outputs together with clearer names and download history.
+- **Batch queue** — Line up repetitive jobs instead of processing files one at a time.
+- **Smarter file routing** — Drop in a file and get pointed toward the tools that can actually help.
+- **Intent search and guided recipes** — Describe the job, or follow a named multi-step workflow from start to finish.
+- **Don't lose your place** — Persistent workspaces, autosaved drafts, per-tool URLs, and close protection help you pick up where you left off.
+- **Controls in human terms** — Aim for outcomes such as “under 200 KB” instead of guessing technical settings.
+- **Profile, brand kit, collections, and settings** — Reuse your details and defaults across tools instead of entering them again and again.
+
+See the full [changelog](./CHANGELOG.md) for the release notes.
 
 ## Tools by bench
 
@@ -70,6 +89,7 @@ This repo exists so you can shape what gets built next:
 
 ## Roadmap
 
+- [x] Workflow Continuity: send-to handoffs, working/output trays, batch queue, intent search, guided recipes, and per-tool URLs
 - [x] PDF Studio with page-range tools and change history
 - [x] Color Extractor, Daily Planner, and Breath Assist workspaces
 - [x] Command palette and mobile bottom navigation
